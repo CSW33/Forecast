@@ -90,3 +90,7 @@ python train.py --smoke-test
 ```
 
 The tests cover the explicit error recurrence, gradients across chunk boundaries, causal decoding, prefix reuse, and checkpoint loading. A BF16 CUDA device with FLA enables the additional inference and fused training comparisons. The smoke test runs two CPU updates on a small model and synthetic data.
+
+## License
+
+The Forecast source code and documentation are released under the [MIT License](LICENSE). The [Forecast 1.3B weights](https://huggingface.co/CSW33/Forecast-1.3B-100BFineWeb) are also licensed under MIT. Third-party dependencies, datasets, and the separately obtained tokenizer remain subject to their respective terms.
